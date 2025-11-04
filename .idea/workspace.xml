@@ -5,7 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="232fc8d2-bacd-4378-b825-131cde96f590" name="Changes" comment="Karadavut">
+      <change afterPath="$PROJECT_DIR$/password-manager/AUFGABE5_DOKUMENTATION.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/password-manager/TASK5_ANLEITUNG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/password-manager/Task5Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/password-manager/setup-task5.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/password-manager/task5-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/password-manager/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/password-manager/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

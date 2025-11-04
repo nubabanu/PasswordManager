@@ -5,10 +5,12 @@
     <option name="originalFiles">
       <list>
         <option value="$USER_HOME$/Downloads/code/pom.xml" />
+        <option value="$PROJECT_DIR$/DevTasks/ueb02/first-maven-project/pom.xml" />
+        <option value="$PROJECT_DIR$/password-manager/pom.xml" />
       </list>
     </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="openjdk-24" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="openjdk-25" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/ueb01/out" />
   </component>
 </project>
