@@ -3,7 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/ueb01/PalindromeChecker/PalindromeChecker.iml" filepath="$PROJECT_DIR$/ueb01/PalindromeChecker/PalindromeChecker.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ueb01/.idea/swt25_karadavut_kardas_yalcin.iml" filepath="$PROJECT_DIR$/ueb01/.idea/swt25_karadavut_kardas_yalcin.iml" />
     </modules>
   </component>
 </project>
